@@ -19,3 +19,10 @@
 12) On the terminal, navigate to `simple-todoapp-django` and run `python manage.py migrate`
 13) Run the server by clicking the play button for the run configuration you set up
 14) Navigate to 127.0.0.1:8000! Your app should load.
+
+Lab solution:
+what I get when I add a task:
+[22/Sep/2025 17:15:36] "POST /add/ HTTP/1.1" 302 0
+[22/Sep/2025 17:15:36] "GET / HTTP/1.1" 200 835
+Not Found: /.well-known/appspecific/com.chrome.devtools.json
+[22/Sep/2025 17:15:36] "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 2753

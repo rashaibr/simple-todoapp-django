@@ -18,6 +18,8 @@ def add_task(request):
         if form.is_valid():
             form.save()
 
+        print("task added")
+
     return redirect('index')
 
 
